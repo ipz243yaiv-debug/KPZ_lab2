@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="KPZ_Lab2.Subscription" Collapsed="true">
+    <Position X="8.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAgAAAEAAAAAAAAAAAAAAEAAAAAAAAAAAEAA=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.DomesticSubscription" Collapsed="true">
+    <Position X="8.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.EducationalSubscription" Collapsed="true">
+    <Position X="10.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.PremiumSubscription" Collapsed="true">
+    <Position X="6" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.SubscriptionProvider" Collapsed="true">
+    <Position X="8.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.WebSite" Collapsed="true">
+    <Position X="10.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.MobileApp" Collapsed="true">
+    <Position X="6" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.ManagerCall" Collapsed="true">
+    <Position X="8.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAI=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="KPZ_Lab2.Program" Collapsed="true">
+    <Position X="13" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>task1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
